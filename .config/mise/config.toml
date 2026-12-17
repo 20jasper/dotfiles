@@ -1,5 +1,7 @@
 [tools]
 # Baseline tier: every machine, including plain servers.
+# Listed first: with it present, mise installs cargo: tools as prebuilt binaries instead of compiling.
+cargo-binstall = "latest"
 github-cli = "latest"
 zoxide = "latest"
 ripgrep = "latest"
