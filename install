@@ -37,17 +37,20 @@ else
   mods=$(ls modules | sed 's/\.sh$//' | fzf --multi --bind 'ctrl-a:select-all' --header 'tab: select, enter: confirm, ctrl-a: select all')
 fi
 
-# mise-dev has to run before anything that consumes dev-tier tools.
+# One failing module must not stop the rest (a broken skills install should not
+# skip dcg). Report failures at the end and exit non-zero.
+failed=()
+
+# mise-dev has to run before anything that consumes dev-tier tools. mise installs
+# every tool it can even when one fails, so carry on and let modules that miss a
+# tool report it themselves.
 if echo "$mods" | grep -qx mise-dev; then
-  bash modules/mise-dev.sh </dev/null
+  bash modules/mise-dev.sh </dev/null || failed+=("mise-dev")
   export MISE_ENV=dev
   eval "$(mise activate bash)"
   mods=$(echo "$mods" | grep -vx mise-dev || true)
 fi
 
-# One failing module must not stop the rest (a broken skills install should not
-# skip dcg). Report failures at the end and exit non-zero.
-failed=()
 for m in $mods; do
   bash "modules/$m.sh" </dev/null || failed+=("$m")
 done
