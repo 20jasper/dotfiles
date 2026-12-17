@@ -30,17 +30,6 @@
       "sourceUrl": "https://github.com/CodSpeedHQ/codspeed.git",
       "updatedAt": "2026-12-17T04:12:55.604Z"
     },
-    "humanizer": {
-      "commit": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
-      "installedAt": "2026-09-07T17:44:51.741Z",
-      "pluginName": "humanizer",
-      "skillFolderHash": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
-      "skillPath": "SKILL.md",
-      "source": "blader/humanizer",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/blader/humanizer.git",
-      "updatedAt": "2026-12-17T04:12:56.525Z"
-    },
     "pnpm": {
       "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
       "installedAt": "2026-04-30T03:45:39.736Z",
