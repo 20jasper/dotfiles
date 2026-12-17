@@ -8,3 +8,4 @@ skills add antfu/skills -g -s pnpm -y
 skills add neolabhq/context-engineering-kit -g -s test-driven-development -y
 skills add CodSpeedHQ/codspeed -g -s codspeed-optimize -y
 skills add blader/humanizer -g -y
+skills add max-sixty/worktrunk -g -s worktrunk -y

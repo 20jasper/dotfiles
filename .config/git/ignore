@@ -1,0 +1,5 @@
+# Global gitignore (core.excludesFile default: ~/.config/git/ignore)
+mise.local.toml
+.worktreeinclude
+AGENTS.local.md
+**/.claude/settings.local.json

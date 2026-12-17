@@ -10,6 +10,7 @@ sqlite = "latest"
 # agents / editors
 claude = "latest"
 "npm:skills" = "latest"
+worktrunk = "latest"
 opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
 "npm:@github/copilot" = "latest"
 

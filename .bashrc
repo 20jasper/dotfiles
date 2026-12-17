@@ -34,6 +34,7 @@ command -v mise &>/dev/null && eval "$(mise activate bash)"
 
 export EDITOR=vim
 export VISUAL=vim
+export RIPGREP_CONFIG_PATH="$HOME/.config/ripgrep/config"
 
 set -o vi
 
@@ -46,4 +47,7 @@ HISTFILESIZE=200000
 source "$HOME/.bash_prompt"
 command -v fzf &>/dev/null && eval "$(fzf --bash)"
 
+# Non-interactive shells (agents, scripts) reuse zoxide's functions without its
+# prompt hook, so its doctor warns on every `cd`. The warning is noise there.
+export _ZO_DOCTOR=0
 command -v zoxide &>/dev/null && eval "$(zoxide init bash --cmd cd)"

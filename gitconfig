@@ -5,8 +5,17 @@
 	rebase = true
 [rebase]
 	autoStash = true
+	autoSquash = true
 [rerere]
 	enabled = true
+[init]
+	defaultBranch = main
+[merge]
+	conflictstyle = zdiff3
+[core]
+	commitGraph = true
+[apply]
+	whitespace = fix
 [fetch]
 	prune = true
 [push]

@@ -1,0 +1,2 @@
+# All worktrees live in ~/coding/worktrees/<repo>-<branch>, next to the repos in ~/coding.
+worktree-path = "{{ repo_path }}/../worktrees/{{ repo }}-{{ branch | sanitize }}"

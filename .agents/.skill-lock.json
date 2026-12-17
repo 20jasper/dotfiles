@@ -65,6 +65,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/antfu/skills.git",
       "updatedAt": "2026-09-28T00:52:11.543Z"
+    },
+    "worktrunk": {
+      "commit": "f04763269500698b263b42dcf0c301fe3f6fc481",
+      "installedAt": "2026-12-17T04:06:08.970Z",
+      "skillFolderHash": "0bcf41b9f3ce4f68febb222d47e5a6017d715ebb",
+      "skillPath": "skills/worktrunk/SKILL.md",
+      "source": "max-sixty/worktrunk",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/max-sixty/worktrunk.git",
+      "updatedAt": "2026-12-17T04:06:08.970Z"
     }
   },
   "version": 3
