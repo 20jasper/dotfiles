@@ -28,7 +28,7 @@
       "source": "CodSpeedHQ/codspeed",
       "sourceType": "github",
       "sourceUrl": "https://github.com/CodSpeedHQ/codspeed.git",
-      "updatedAt": "2026-12-17T04:12:55.604Z"
+      "updatedAt": "2026-12-17T04:52:49.997Z"
     },
     "pnpm": {
       "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
@@ -38,7 +38,7 @@
       "source": "antfu/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/antfu/skills.git",
-      "updatedAt": "2026-12-17T04:12:49.480Z"
+      "updatedAt": "2026-12-17T04:52:44.655Z"
     },
     "test-driven-development": {
       "commit": "65cedb2710201276ff0422ca2c8ba3ad4232225c",
@@ -48,7 +48,7 @@
       "source": "NeoLabHQ/context-engineering-kit",
       "sourceType": "github",
       "sourceUrl": "https://github.com/NeoLabHQ/context-engineering-kit.git",
-      "updatedAt": "2026-12-17T04:12:50.944Z"
+      "updatedAt": "2026-12-17T04:52:45.922Z"
     },
     "vitest": {
       "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
@@ -58,7 +58,7 @@
       "source": "antfu/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/antfu/skills.git",
-      "updatedAt": "2026-12-17T04:12:47.691Z"
+      "updatedAt": "2026-12-17T04:52:43.958Z"
     },
     "worktrunk": {
       "commit": "f04763269500698b263b42dcf0c301fe3f6fc481",
@@ -68,7 +68,7 @@
       "source": "max-sixty/worktrunk",
       "sourceType": "github",
       "sourceUrl": "https://github.com/max-sixty/worktrunk.git",
-      "updatedAt": "2026-12-17T04:12:58.532Z"
+      "updatedAt": "2026-12-17T04:52:52.372Z"
     }
   },
   "version": 3
