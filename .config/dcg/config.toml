@@ -40,6 +40,15 @@ custom_paths = [
 "strict_git:rebase" = "log"
 "strict_git:commit-amend" = "log"
 
+# force-push and branch deletion: not blocked outright, but I get asked
+"core.git:push-force-long" = "ask"
+"core.git:push-force-short" = "ask"
+"strict_git:push-force-any" = "ask"
+"core.git:branch-delete" = "ask"
+"core.git:branch-force-delete" = "ask"
+"strict_git:push-delete" = "ask"
+"strict_git:push-delete-refspec" = "ask"
+
 # review gate
 "personal.gate:git-push" = "ask"
 "personal.gate:git-tag" = "ask"
