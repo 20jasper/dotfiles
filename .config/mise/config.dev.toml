@@ -27,15 +27,17 @@ actionlint = "latest"
 zizmor = "latest"
 shellcheck = "0.12.0"
 
-# rust tooling: prebuilt binaries (aqua/github) so nothing compiles from source.
-# Only cargo-smart-release has no release binaries, so it stays on the cargo backend.
+# rust tooling: prebuilt binaries so nothing compiles from source.
+# cargo-smart-release publishes no releases; the community-built cargo-quickinstall
+# binary is used instead (the cargo backend disables that source) with a pinned sha256.
+# To bump: change version, fetch the new tarball from cargo-bins/cargo-quickinstall, update checksum.
 "github:Byron/cargo-diet" = "1.4.2"
 cargo-deny = "0.22.3"
 "github:orium/cargo-rdme" = "2.2.3"
 "github:Boshen/cargo-shear" = "latest"
 cargo-audit = "latest"
 "github:kbknapp/cargo-outdated" = "latest"
-"cargo:cargo-smart-release" = "0.22.0"
+"http:cargo-smart-release" = { version = "0.22.0", url = "https://github.com/cargo-bins/cargo-quickinstall/releases/download/cargo-smart-release-{{version}}/cargo-smart-release-{{version}}-x86_64-unknown-linux-gnu.tar.gz", checksum = "sha256:3f7d89540b0258924d44dc844a1d03e1b47e4d519ab7b51d7416fe63283dbb7f" }
 "github:tbillington/kondo" = "latest"
 
 # destructive command guard
