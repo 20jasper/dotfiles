@@ -11,7 +11,7 @@ sqlite = "latest"
 claude = "latest"
 "npm:skills" = "latest"
 worktrunk = "latest"
-opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
+opencode = "latest"
 "npm:@github/copilot" = "latest"
 
 # JS tooling

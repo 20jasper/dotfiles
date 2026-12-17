@@ -21,50 +21,55 @@
   ],
   "skills": {
     "codspeed-optimize": {
+      "commit": "c2065311137e608feddfa4fc0e89389d4c1f5338",
       "installedAt": "2026-10-28T02:03:16.881Z",
-      "skillFolderHash": "d189eb7fc69c1cb456d05aefeb8a465d56e51eb4",
+      "skillFolderHash": "4e5d06ec50592ba431adb48838288a958cd3fe84",
       "skillPath": "skills/codspeed-optimize/SKILL.md",
       "source": "CodSpeedHQ/codspeed",
       "sourceType": "github",
       "sourceUrl": "https://github.com/CodSpeedHQ/codspeed.git",
-      "updatedAt": "2026-10-28T02:03:16.881Z"
+      "updatedAt": "2026-12-17T04:12:55.604Z"
     },
     "humanizer": {
+      "commit": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
       "installedAt": "2026-09-07T17:44:51.741Z",
       "pluginName": "humanizer",
-      "skillFolderHash": "9862685f575c65a8247f90369951df1b3416e3d6",
+      "skillFolderHash": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
       "skillPath": "SKILL.md",
       "source": "blader/humanizer",
       "sourceType": "github",
       "sourceUrl": "https://github.com/blader/humanizer.git",
-      "updatedAt": "2026-09-07T17:44:51.741Z"
+      "updatedAt": "2026-12-17T04:12:56.525Z"
     },
     "pnpm": {
+      "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
       "installedAt": "2026-04-30T03:45:39.736Z",
-      "skillFolderHash": "4be8fd8b101fbcba93f2fbc432802034b294c790",
+      "skillFolderHash": "5d8584e5cf3696b44ee0dcbb3bcc859890a99001",
       "skillPath": "skills/pnpm/SKILL.md",
       "source": "antfu/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/antfu/skills.git",
-      "updatedAt": "2026-09-28T00:52:13.255Z"
+      "updatedAt": "2026-12-17T04:12:49.480Z"
     },
     "test-driven-development": {
+      "commit": "65cedb2710201276ff0422ca2c8ba3ad4232225c",
       "installedAt": "2026-09-01T03:42:58.130Z",
       "skillFolderHash": "bace396b4bd89d610971646687dc1951c2e210b6",
       "skillPath": "skills/test-driven-development/SKILL.md",
-      "source": "neolabhq/context-engineering-kit",
+      "source": "NeoLabHQ/context-engineering-kit",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/neolabhq/context-engineering-kit.git",
-      "updatedAt": "2026-09-28T00:52:15.819Z"
+      "sourceUrl": "https://github.com/NeoLabHQ/context-engineering-kit.git",
+      "updatedAt": "2026-12-17T04:12:50.944Z"
     },
     "vitest": {
+      "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
       "installedAt": "2026-04-30T03:45:39.735Z",
-      "skillFolderHash": "6e59e3b95305499c21fc401b3dbddedbb8ead8a6",
+      "skillFolderHash": "be4e34bc66369fd35b4de2ed50d9f3e8af5b133a",
       "skillPath": "skills/vitest/SKILL.md",
       "source": "antfu/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/antfu/skills.git",
-      "updatedAt": "2026-09-28T00:52:11.543Z"
+      "updatedAt": "2026-12-17T04:12:47.691Z"
     },
     "worktrunk": {
       "commit": "f04763269500698b263b42dcf0c301fe3f6fc481",
@@ -74,7 +79,7 @@
       "source": "max-sixty/worktrunk",
       "sourceType": "github",
       "sourceUrl": "https://github.com/max-sixty/worktrunk.git",
-      "updatedAt": "2026-12-17T04:06:08.970Z"
+      "updatedAt": "2026-12-17T04:12:58.532Z"
     }
   },
   "version": 3

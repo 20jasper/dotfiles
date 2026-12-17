@@ -29,7 +29,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash \"$HOME/dotfiles/.claude/hooks/caveman-statusline.sh\""
+    "command": "true"
   },
   "enabledPlugins": {
     "caveman@caveman": true,
