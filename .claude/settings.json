@@ -21,7 +21,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "/home/jacob/.local/share/mise/installs/github-dicklesworthstone-destructive-command-guard/0.15.3/dcg"
+            "command": "/home/jacob/.local/share/mise/installs/github-dicklesworthstone-destructive-command-guard/0.18.1/dcg"
           }
         ]
       }

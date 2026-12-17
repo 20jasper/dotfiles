@@ -41,4 +41,4 @@ shellcheck = "0.11.0"
 # destructive command guard
 # Pinned: the hook path in .claude/settings.json embeds this version.
 # To bump: change it here, `mise install`, then `bash modules/dcg.sh` and commit settings.json.
-"github:Dicklesworthstone/destructive_command_guard" = "0.15.3"
+"github:Dicklesworthstone/destructive_command_guard" = "0.18.1"

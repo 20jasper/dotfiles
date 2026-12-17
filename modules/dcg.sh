@@ -9,4 +9,6 @@ ln -sfn "${DOTFILES:-$HOME/dotfiles}/.config/dcg/packs" "$HOME/.config/dcg/packs
 # binary path into the symlinked settings.json; the mise pin keeps it identical
 # on every machine, so this should leave git clean.
 dcg install --force
+# The opencode plugin is a separate target and goes stale after a dcg bump.
+dcg install --opencode --force
 dcg doctor || echo "dcg doctor reported issues (see above)" >&2
