@@ -36,6 +36,10 @@ custom_paths = [
 ]
 
 [policy.rules]
+# history rewrites are recoverable through the reflog; the rest of strict_git stays on
+"strict_git:rebase" = "log"
+"strict_git:commit-amend" = "log"
+
 # review gate
 "personal.gate:git-push" = "ask"
 "personal.gate:git-tag" = "ask"
