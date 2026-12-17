@@ -3,8 +3,7 @@ id: personal.gate
 name: Personal review gate
 version: 1.0.0
 description: |
-  Commands that aren't destructive but are visible to others and shouldn't
-  fire on autopilot — require explicit review every time.
+  Non-destructive writes that still need a human to say go.
 
 keywords:
   - git
@@ -16,39 +15,102 @@ destructive_patterns:
     severity: high
     executables:
       - git
-    description: git push is visible to others — confirm before sending.
+    description: confirm before push
 
   - name: gh-pr-create
     pattern: gh\s+pr\s+create
     severity: high
     executables:
       - gh
-    description: Opening a PR is visible to others — confirm before sending.
+    description: confirm before PR create
 
   - name: gh-pr-close
     pattern: gh\s+pr\s+close
     severity: high
     executables:
       - gh
-    description: Closing a PR is visible to others — confirm before sending.
+    description: confirm before PR close
 
   - name: gh-pr-merge
     pattern: gh\s+pr\s+merge
     severity: high
     executables:
       - gh
-    description: Merging a PR is visible to others — confirm before sending.
+    description: confirm before PR merge
 
   - name: git-tag
     pattern: git\s+tag\s+(?!-l\b|--list\b|-d\b|--delete\b)\S
     severity: high
     executables:
       - git
-    description: Creating a tag is easy to push by accident later — confirm before creating.
+    description: confirm before tag create
 
   - name: gh-release-create
     pattern: gh\s+release\s+create
     severity: high
     executables:
       - gh
-    description: Publishing a release is visible to others — confirm before sending.
+    description: confirm before release create
+
+  - name: gh-repo-create
+    pattern: gh\s+repo\s+create
+    severity: high
+    executables:
+      - gh
+    description: confirm before repo create
+
+  - name: gh-pr-edit
+    pattern: gh\s+pr\s+edit
+    severity: high
+    executables:
+      - gh
+    description: confirm before PR edit
+
+  - name: gh-pr-review
+    pattern: gh\s+pr\s+review
+    severity: high
+    executables:
+      - gh
+    description: confirm before PR review
+
+  - name: gh-pr-comment
+    pattern: gh\s+pr\s+comment
+    severity: high
+    executables:
+      - gh
+    description: confirm before PR comment
+
+  - name: gh-issue-create
+    pattern: gh\s+issue\s+create
+    severity: high
+    executables:
+      - gh
+    description: confirm before issue create
+
+  - name: gh-issue-edit
+    pattern: gh\s+issue\s+edit
+    severity: high
+    executables:
+      - gh
+    description: confirm before issue edit
+
+  - name: gh-issue-comment
+    pattern: gh\s+issue\s+comment
+    severity: high
+    executables:
+      - gh
+    description: confirm before issue comment
+
+  - name: gh-issue-close
+    pattern: gh\s+issue\s+close
+    severity: high
+    executables:
+      - gh
+    description: confirm before issue close
+
+  - name: gh-api-write
+    pattern: (?i)gh\s+api\b.*(?:-x\s*|--method(?:=|\s+))(?:post|put|patch)\b
+    severity: high
+    executables:
+      - gh
+    description: confirm before raw API write

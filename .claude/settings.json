@@ -1,4 +1,7 @@
 {
+  "attribution": {
+    "sessionUrl": false
+  },
   "model": "sonnet",
   "hooks": {
     "SessionStart": [
@@ -6,32 +9,19 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"/home/jacob/.claude/hooks/caveman-activate.js\"",
-            "timeout": 5,
-            "statusMessage": "Loading caveman mode..."
-          }
-        ]
-      }
-    ],
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node \"/home/jacob/.claude/hooks/caveman-mode-tracker.js\"",
-            "timeout": 5,
-            "statusMessage": "Tracking caveman mode..."
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'",
+            "timeout": 5
           }
         ]
       }
     ],
     "PreToolUse": [
       {
-        "matcher": "Bash|PowerShell",
+        "matcher": "Bash|PowerShell|Monitor",
         "hooks": [
           {
             "type": "command",
-            "command": "/home/jacob/.local/share/mise/installs/github-dicklesworthstone-destructive-command-guard/0.13.9/dcg"
+            "command": "/home/jacob/.local/share/mise/installs/github-dicklesworthstone-destructive-command-guard/0.15.3/dcg"
           }
         ]
       }
@@ -39,7 +29,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash \"/home/jacob/.claude/hooks/caveman-statusline.sh\""
+    "command": "bash \"$HOME/dotfiles/.claude/hooks/caveman-statusline.sh\""
   },
   "enabledPlugins": {
     "caveman@caveman": true,
@@ -56,8 +46,5 @@
   "effortLevel": "medium",
   "skipDangerousModePermissionPrompt": false,
   "theme": "dark",
-  "agentPushNotifEnabled": true,
-  "attribution": {
-    "sessionUrl": false
-  }
+  "agentPushNotifEnabled": true
 }

@@ -1,23 +1,43 @@
+# Dev tier: only loaded when MISE_ENV=dev, which .bashrc sets when this file
+# is linked into ~/.config/mise (done by modules/mise-dev.sh).
+# Servers never link it, so they stay on the baseline config alone.
 [tools]
-actionlint = "latest"
-"cargo:cargo-diet" = "latest"
-"cargo:cargo-shear" = "latest"
-node = "26"
-rust = "latest"
-"npm:@anthropic-ai/claude-code" = "latest"
-"npm:@github/copilot" = "latest"
-"npm:autocannon" = "latest"
-"npm:oxlint" = "1.77.0"
+# runtimes
+node = "latest"
+pnpm = "12"
 sqlite = "latest"
-zizmor = "latest"
+
+# agents / editors
+claude = "latest"
+"npm:skills" = "latest"
+opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
+"npm:@github/copilot" = "latest"
+
+# JS tooling
+"npm:oxlint" = "1.77.0"
 "npm:oxfmt" = "0.62.0"
-hyperfine = "latest"
+"npm:autocannon" = "latest"
+
+# build / release / lint
 cmake = "latest"
 just = "latest"
+hyperfine = "latest"
 pinact = "latest"
+actionlint = "latest"
+zizmor = "latest"
+shellcheck = "0.11.0"
+
+# rust tooling
+"cargo:cargo-diet" = "1.3.0"
+"cargo:cargo-deny" = "0.19.6"
+"cargo:cargo-rdme" = "2.0.1"
+"cargo:cargo-shear" = "latest"
 "cargo:cargo-audit" = "latest"
-"cargo:cargo-smart-release" = "latest"
 "cargo:cargo-outdated" = "latest"
+"cargo:cargo-smart-release" = "0.21.13"
 "cargo:kondo" = "latest"
-"github:Dicklesworthstone/destructive_command_guard" = { version = "latest", exe = "dcg" }
-pnpm = "12.3.4"
+
+# destructive command guard
+# Pinned: the hook path in .claude/settings.json embeds this version.
+# To bump: change it here, `mise install`, then `bash modules/dcg.sh` and commit settings.json.
+"github:Dicklesworthstone/destructive_command_guard" = "0.15.3"

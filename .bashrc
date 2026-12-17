@@ -26,6 +26,10 @@ unset rc
 
 [ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
 
+# Dev boxes get the extra mise tier; servers stay baseline-only.
+if [ -f "$HOME/.config/mise/config.dev.toml" ]; then
+  export MISE_ENV=dev
+fi
 command -v mise &>/dev/null && eval "$(mise activate bash)"
 
 export EDITOR=vim
@@ -41,7 +45,5 @@ HISTFILESIZE=200000
 
 source "$HOME/.bash_prompt"
 command -v fzf &>/dev/null && eval "$(fzf --bash)"
-
-[ -d "$HOME/.opencode/bin" ] && export PATH="$HOME/.opencode/bin:$PATH"
 
 command -v zoxide &>/dev/null && eval "$(zoxide init bash --cmd cd)"

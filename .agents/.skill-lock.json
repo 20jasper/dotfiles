@@ -1,51 +1,71 @@
 {
-  "version": 3,
-  "skills": {
-    "vitest": {
-      "source": "antfu/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/antfu/skills.git",
-      "skillPath": "skills/vitest/SKILL.md",
-      "skillFolderHash": "6e59e3b95305499c21fc401b3dbddedbb8ead8a6",
-      "installedAt": "2026-04-30T03:45:39.735Z",
-      "updatedAt": "2026-09-01T03:46:01.266Z"
-    },
-    "pnpm": {
-      "source": "antfu/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/antfu/skills.git",
-      "skillPath": "skills/pnpm/SKILL.md",
-      "skillFolderHash": "4be8fd8b101fbcba93f2fbc432802034b294c790",
-      "installedAt": "2026-04-30T03:45:39.736Z",
-      "updatedAt": "2026-09-01T03:46:05.216Z"
-    },
-    "test-driven-development": {
-      "source": "neolabhq/context-engineering-kit",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neolabhq/context-engineering-kit.git",
-      "skillPath": "skills/test-driven-development/SKILL.md",
-      "skillFolderHash": "bace396b4bd89d610971646687dc1951c2e210b6",
-      "installedAt": "2026-09-01T03:42:58.130Z",
-      "updatedAt": "2026-09-01T03:46:10.103Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
   "lastSelectedAgents": [
     "amp",
-    "antigravity",
     "cline",
     "codex",
     "cursor",
-    "deepagents",
-    "dexto",
-    "firebender",
+    "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
-    "kimi-cli",
+    "kilo",
+    "kimi-code-cli",
     "opencode",
+    "pi",
     "warp",
+    "zed",
     "claude-code"
-  ]
+  ],
+  "skills": {
+    "codspeed-optimize": {
+      "installedAt": "2026-10-28T02:03:16.881Z",
+      "skillFolderHash": "d189eb7fc69c1cb456d05aefeb8a465d56e51eb4",
+      "skillPath": "skills/codspeed-optimize/SKILL.md",
+      "source": "CodSpeedHQ/codspeed",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/CodSpeedHQ/codspeed.git",
+      "updatedAt": "2026-10-28T02:03:16.881Z"
+    },
+    "humanizer": {
+      "installedAt": "2026-09-07T17:44:51.741Z",
+      "pluginName": "humanizer",
+      "skillFolderHash": "9862685f575c65a8247f90369951df1b3416e3d6",
+      "skillPath": "SKILL.md",
+      "source": "blader/humanizer",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/blader/humanizer.git",
+      "updatedAt": "2026-09-07T17:44:51.741Z"
+    },
+    "pnpm": {
+      "installedAt": "2026-04-30T03:45:39.736Z",
+      "skillFolderHash": "4be8fd8b101fbcba93f2fbc432802034b294c790",
+      "skillPath": "skills/pnpm/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/antfu/skills.git",
+      "updatedAt": "2026-09-28T00:52:13.255Z"
+    },
+    "test-driven-development": {
+      "installedAt": "2026-09-01T03:42:58.130Z",
+      "skillFolderHash": "bace396b4bd89d610971646687dc1951c2e210b6",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "source": "neolabhq/context-engineering-kit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neolabhq/context-engineering-kit.git",
+      "updatedAt": "2026-09-28T00:52:15.819Z"
+    },
+    "vitest": {
+      "installedAt": "2026-04-30T03:45:39.735Z",
+      "skillFolderHash": "6e59e3b95305499c21fc401b3dbddedbb8ead8a6",
+      "skillPath": "skills/vitest/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/antfu/skills.git",
+      "updatedAt": "2026-09-28T00:52:11.543Z"
+    }
+  },
+  "version": 3
 }

@@ -1,4 +1,6 @@
 [tools]
+# Baseline tier: every machine, including plain servers.
+github-cli = "latest"
 zoxide = "latest"
 ripgrep = "latest"
 jq = "latest"

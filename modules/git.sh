@@ -1,1 +1,1 @@
-ln -sfn "$HOME/dotfiles/gitconfig" "$HOME/.gitconfig"
+ln -sfn "${DOTFILES:-$HOME/dotfiles}/gitconfig" "$HOME/.gitconfig"
